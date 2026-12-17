@@ -72,14 +72,14 @@ Computer Engineering student at San Jose State University, aspiring embedded sys
 <tr>
 <td width="50%" valign="top">
 
-**[Edge AI Smart Entry Assistant](https://github.com/Lakshmikandala0103)** &nbsp;`in progress`
+**[Edge AI Smart Entry Assistant](https://wokwi.com/projects/481445168570159105)** &nbsp;`simulation`
 <br/>On-device multi-user presence detection and departure-intent prediction using BLE RSSI. No cloud.
 <br/><sub>C++ · Python · ESP32 · Raspberry Pi</sub>
 
 </td>
 <td width="50%" valign="top">
 
-**[Numina: AI Finance Assistant](https://github.com/japath59/numina)**
+**[Numina: AI Finance Assistant](https://github.com/Lakshmikandala0103/numina)**
 <br/>Conversational personal-finance app with multi-turn budgeting guidance on IBM watsonx.
 <br/><sub>Next.js · TypeScript · IBM watsonx</sub>
 
@@ -88,7 +88,7 @@ Computer Engineering student at San Jose State University, aspiring embedded sys
 <tr>
 <td width="50%" valign="top">
 
-**[Multimodal Real Estate Price Estimator](https://github.com/Lakshmikandala0103)**
+**[Multimodal Real Estate Price Estimator](https://lakshmikandala0103.github.io/real-estate-ml/)**
 <br/>CNN fusing property images with tabular features for Southern California price prediction.
 <br/><sub>Python · CNNs · Feature Engineering</sub>
 
