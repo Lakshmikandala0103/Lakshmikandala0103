@@ -36,64 +36,72 @@ Computer Engineering student at San Jose State University, aspiring embedded sys
 
 **`{ }` Languages**
 <br/>
-<img src="https://img.shields.io/badge/C++-00b4d8?style=flat-square&labelColor=020d0f&color=00b4d8"/> <img src="https://img.shields.io/badge/Python-00b4d8?style=flat-square&labelColor=020d0f&color=00b4d8"/> <img src="https://img.shields.io/badge/JavaScript-00b4d8?style=flat-square&labelColor=020d0f&color=00b4d8"/> <img src="https://img.shields.io/badge/TypeScript-00b4d8?style=flat-square&labelColor=020d0f&color=00b4d8"/> <img src="https://img.shields.io/badge/SQL-00b4d8?style=flat-square&labelColor=020d0f&color=00b4d8"/> <img src="https://img.shields.io/badge/x86_Assembly-00b4d8?style=flat-square&labelColor=020d0f&color=00b4d8"/> <img src="https://img.shields.io/badge/Verilog_HDL-00b4d8?style=flat-square&labelColor=020d0f&color=00b4d8"/>
-
-</td></tr>
+`C++` · `Python` · `JavaScript` · `TypeScript` · `SQL` · `x86 Assembly` · `Verilog HDL`</td></tr>
 <tr><td>
 
 **`⬡` Frontend**
 <br/>
-<img src="https://img.shields.io/badge/React-0096c7?style=flat-square&labelColor=020d0f&color=0096c7"/> <img src="https://img.shields.io/badge/Next.js-0096c7?style=flat-square&labelColor=020d0f&color=0096c7"/> <img src="https://img.shields.io/badge/Tailwind_CSS-0096c7?style=flat-square&labelColor=020d0f&color=0096c7"/> <img src="https://img.shields.io/badge/Framer_Motion-0096c7?style=flat-square&labelColor=020d0f&color=0096c7"/> <img src="https://img.shields.io/badge/HTML-0096c7?style=flat-square&labelColor=020d0f&color=0096c7"/> <img src="https://img.shields.io/badge/CSS-0096c7?style=flat-square&labelColor=020d0f&color=0096c7"/> <img src="https://img.shields.io/badge/Figma-0096c7?style=flat-square&labelColor=020d0f&color=0096c7"/>
-
-</td></tr>
+`React` · `Next.js` · `Tailwind CSS` · `Framer Motion` · `HTML` · `CSS` · `Figma`</td></tr>
 <tr><td>
 
 **`⬢` Backend & Data**
 <br/>
-<img src="https://img.shields.io/badge/Node.js-0077a8?style=flat-square&labelColor=020d0f&color=0077a8"/> <img src="https://img.shields.io/badge/Express.js-0077a8?style=flat-square&labelColor=020d0f&color=0077a8"/> <img src="https://img.shields.io/badge/PostgreSQL-0077a8?style=flat-square&labelColor=020d0f&color=0077a8"/> <img src="https://img.shields.io/badge/MongoDB-0077a8?style=flat-square&labelColor=020d0f&color=0077a8"/> <img src="https://img.shields.io/badge/ETL_Pipelines-0077a8?style=flat-square&labelColor=020d0f&color=0077a8"/> <img src="https://img.shields.io/badge/REST_APIs-0077a8?style=flat-square&labelColor=020d0f&color=0077a8"/>
-
-</td></tr>
+`Node.js` · `Express.js` · `PostgreSQL` · `MongoDB` · `ETL Pipelines` · `REST APIs`</td></tr>
 <tr><td>
 
 **`◈` AI & Machine Learning**
 <br/>
-<img src="https://img.shields.io/badge/CNNs-00c896?style=flat-square&labelColor=020d0f&color=00c896"/> <img src="https://img.shields.io/badge/Feature_Engineering-00c896?style=flat-square&labelColor=020d0f&color=00c896"/> <img src="https://img.shields.io/badge/Multimodal_Learning-00c896?style=flat-square&labelColor=020d0f&color=00c896"/> <img src="https://img.shields.io/badge/Predictive_Modeling-00c896?style=flat-square&labelColor=020d0f&color=00c896"/> <img src="https://img.shields.io/badge/Prompt_Engineering-00c896?style=flat-square&labelColor=020d0f&color=00c896"/> <img src="https://img.shields.io/badge/IBM_watsonx-00c896?style=flat-square&labelColor=020d0f&color=00c896"/>
-
-</td></tr>
+`CNNs` · `Feature Engineering` · `Multimodal Learning` · `Predictive Modeling` · `Prompt Engineering` · `IBM watsonx`</td></tr>
 <tr><td>
 
 **`⬟` Embedded & Hardware**
 <br/>
-<img src="https://img.shields.io/badge/ESP32-008b8b?style=flat-square&labelColor=020d0f&color=008b8b"/> <img src="https://img.shields.io/badge/Raspberry_Pi-008b8b?style=flat-square&labelColor=020d0f&color=008b8b"/> <img src="https://img.shields.io/badge/BLE_%2F_RSSI-008b8b?style=flat-square&labelColor=020d0f&color=008b8b"/> <img src="https://img.shields.io/badge/Signal_Processing-008b8b?style=flat-square&labelColor=020d0f&color=008b8b"/> <img src="https://img.shields.io/badge/Digital_Logic-008b8b?style=flat-square&labelColor=020d0f&color=008b8b"/> <img src="https://img.shields.io/badge/State_Machines-008b8b?style=flat-square&labelColor=020d0f&color=008b8b"/> <img src="https://img.shields.io/badge/Circuit_Analysis-008b8b?style=flat-square&labelColor=020d0f&color=008b8b"/>
-
-</td></tr>
+`ESP32` · `Raspberry Pi` · `BLE / RSSI` · `Signal Processing` · `Digital Logic` · `State Machines` · `Circuit Analysis`</td></tr>
 <tr><td>
 
 **`⚙` Tools & Workflow**
 <br/>
-<img src="https://img.shields.io/badge/Git-00b4d8?style=flat-square&labelColor=020d0f&color=00b4d8"/> <img src="https://img.shields.io/badge/GitHub-00b4d8?style=flat-square&labelColor=020d0f&color=00b4d8"/> <img src="https://img.shields.io/badge/VS_Code-00b4d8?style=flat-square&labelColor=020d0f&color=00b4d8"/> <img src="https://img.shields.io/badge/Jupyter-00b4d8?style=flat-square&labelColor=020d0f&color=00b4d8"/> <img src="https://img.shields.io/badge/MATLAB-00b4d8?style=flat-square&labelColor=020d0f&color=00b4d8"/> <img src="https://img.shields.io/badge/Agile_%2F_SDLC-00b4d8?style=flat-square&labelColor=020d0f&color=00b4d8"/>
-
-</td></tr>
+`Git` · `GitHub` · `VS Code` · `Jupyter` · `MATLAB` · `Agile / SDLC`</td></tr>
 </table>
 
 <br/>
 
 ## `⬢` Featured Work
 
-<div align="center">
-<img src="https://github-readme-stats-six-alpha-62.vercel.app/api/pin/?username=Lakshmikandala0103&repo=numina&hide_border=true&bg_color=020d0f&title_color=00b4d8&text_color=e8f4f8&icon_color=00c896" />
-<img src="https://github-readme-stats-six-alpha-62.vercel.app/api/pin/?username=Lakshmikandala0103&repo=Lakshmikandala0103.github.io&hide_border=true&bg_color=020d0f&title_color=00b4d8&text_color=e8f4f8&icon_color=00c896" />
-</div>
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
 
-<div align="center">
+**[Edge AI Smart Entry Assistant](https://github.com/Lakshmikandala0103)** &nbsp;`in progress`
+<br/>On-device multi-user presence detection and departure-intent prediction using BLE RSSI. No cloud.
+<br/><sub>C++ · Python · ESP32 · Raspberry Pi</sub>
 
-<a href="https://job-application-bot-nine.vercel.app">
-<img src="https://img.shields.io/badge/job--application--bot-Live_Demo_↗-020d0f?style=for-the-badge&logo=vercel&logoColor=00b4d8&labelColor=020d0f&color=00b4d8" />
-</a>
-<br/>
-<sub>AI-powered job application assistant · TypeScript · source private</sub>
+</td>
+<td width="50%" valign="top">
 
-</div>
+**[Numina: AI Finance Assistant](https://github.com/japath59/numina)**
+<br/>Conversational personal-finance app with multi-turn budgeting guidance on IBM watsonx.
+<br/><sub>Next.js · TypeScript · IBM watsonx</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**[Multimodal Real Estate Price Estimator](https://github.com/Lakshmikandala0103)**
+<br/>CNN fusing property images with tabular features for Southern California price prediction.
+<br/><sub>Python · CNNs · Feature Engineering</sub>
+
+</td>
+<td width="50%" valign="top">
+
+**[Job Application Bot](https://job-application-bot-nine.vercel.app)** &nbsp;`live demo`
+<br/>AI-powered resume tailoring, job discovery, and application tracker. Source private.
+<br/><sub>TypeScript · Node · React</sub>
+
+</td>
+</tr>
+</table>
 
 <br/>
 
