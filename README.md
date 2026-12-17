@@ -88,7 +88,7 @@ Computer Engineering student at San Jose State University, aspiring embedded sys
 <tr>
 <td width="50%" valign="top">
 
-**[Multimodal Real Estate Price Estimator](https://lakshmikandala0103.github.io/real-estate-ml/)**
+**[Multimodal Real Estate Price Estimator](https://lakshmikandala0103.github.io/real-estate-ml/paper.pdf)**
 <br/>CNN fusing property images with tabular features for Southern California price prediction.
 <br/><sub>Python · CNNs · Feature Engineering</sub>
 
